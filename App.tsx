@@ -1,11 +1,17 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import {useState} from 'react';
+import { Button,StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
+  const [count,setcount] = useState<number>();
+  const handlepress = () => console.log("you clicked the button")
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <Text>let me tap that thang girl </Text>
+      <Text>{count}</Text>
+      <Button
+      title="click here"
+      onPress={handlepress}
+      />
     </View>
   );
 }
